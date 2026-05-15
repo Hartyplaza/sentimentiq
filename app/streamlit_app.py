@@ -770,8 +770,9 @@ elif page == "Model Performance":
                 r=vals, theta=cats,
                 fill='toself', name=m.split()[0],
                 line=dict(color=color, width=2),
-                fillcolor=color.replace(')', ',0.1)').replace('rgb', 'rgba')
-                if 'rgb' in color else color + '1a'
+                fillcolor='rgba(99,102,241,0.1)' if color == PRIMARY
+                          else 'rgba(5,150,105,0.1)' if color == SUCCESS
+                          else 'rgba(215,119,7,0.1)'
             ))
         cfg = dict(
             paper_bgcolor=BG_CARD, height=360,
