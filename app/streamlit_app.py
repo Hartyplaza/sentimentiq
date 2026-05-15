@@ -155,6 +155,12 @@ div[data-testid="stRadio"] > label {{ display: none !important; }}
     fill: {TEXT_PRI} !important;
     font-size: 12px !important;
 }}
+/* Force nav labels dark */
+div[data-testid="stRadio"] label p {{
+    color: #0f172a !important;
+    font-weight: 600 !important;
+    font-size: 0.85rem !important;
+}}
 </style>
 """, unsafe_allow_html=True)
 
