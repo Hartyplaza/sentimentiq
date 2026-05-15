@@ -520,6 +520,9 @@ elif page == "Batch Analysis":
         <p class="section-title">Batch Analysis</p>
         <p class="section-sub">Analyse multiple tweets at once — one per line</p>
     </div>""", unsafe_allow_html=True)
+    if not model_loaded:
+        st.warning("Run notebooks 01-04 to generate model files.")
+        st.stop()
 
     default_tweets = """I love this product so much, it changed my life!
 This is absolutely terrible, worst experience ever
