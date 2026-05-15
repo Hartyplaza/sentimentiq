@@ -1,10 +1,17 @@
 ---
+title: SentimentIQ
+emoji: 💬
+colorFrom: blue
+colorTo: purple
+sdk: docker
+app_port: 7860
+pinned: false
 python_version: "3.11"
 ---
 
 # SentimentIQ — Twitter Sentiment Analysis
 
-A system for classifying tweet sentiment using TF-IDF vectorisation and classic machine learning models trained on 1.6 million tweets.
+An end-to-end NLP system for classifying tweet sentiment using TF-IDF vectorisation and classic machine learning models trained on 1.6 million tweets.
 
 **Live Demo:** https://huggingface.co/spaces/Demerchanthart/sentimentiq
 
@@ -12,11 +19,7 @@ A system for classifying tweet sentiment using TF-IDF vectorisation and classic 
 
 ## Problem Statement
 
-Twitter generates over 500 million tweets every day. Understanding public opinion at that scale is impossible through manual review alone.
-
-That’s where SentimentIQ comes in.
-
-SentimentIQ automates sentiment analysis by classifying tweets as positive or negative in milliseconds using a classic NLP pipeline that is fast, interpretable, and accurate.
+Twitter generates 500 million tweets per day. Manually reading them to understand public sentiment is impossible. SentimentIQ automates this — classifying any tweet as positive or negative in milliseconds using a classic NLP pipeline that is fast, interpretable, and accurate.
 
 ---
 
@@ -124,7 +127,7 @@ sentimentiq/
 
 ## Notebooks
 
-### 01: EDA
+### 01 — EDA
 - Class distribution — perfectly balanced 800K/800K (no imbalance handling needed)
 - Tweet length analysis by sentiment
 - Twitter-specific pattern frequency: URLs, @mentions, #hashtags
@@ -132,7 +135,7 @@ sentimentiq/
 - Word clouds (green for positive, red for negative)
 - Vocabulary overlap analysis between sentiments
 
-### 02: Preprocessing
+### 02 — Preprocessing
 - Step-by-step text cleaning with before/after examples
 - Cleaning validation — measures percentage of content removed per tweet
 - Stemming with PorterStemmer — vocabulary size reduction
@@ -140,7 +143,7 @@ sentimentiq/
 - TF-IDF feature analysis — most discriminative words per class
 - Train/test split with stratification
 
-### 03: Modeling
+### 03 — Modeling
 - Logistic Regression (L2, lbfgs solver)
 - Complement Naive Bayes (alpha=0.1)
 - Linear SVM (C=0.1)
@@ -148,7 +151,7 @@ sentimentiq/
 - Confusion matrix comparison
 - Most predictive words via LR coefficients
 
-### 04: Analysis
+### 04 — Analysis
 - Error analysis — false positives and false negatives with tweet examples
 - Confidence distribution — correct vs error predictions
 - High confidence error analysis (most concerning misclassifications)
