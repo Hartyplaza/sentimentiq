@@ -1,0 +1,55 @@
+{
+  "best_model": "Linear SVM",
+  "has_proba": false,
+  "metrics": {
+    "Accuracy": {
+      "Linear SVM": 0.7766,
+      "Logistic Regression": 0.7754,
+      "Complement Naive Bayes": 0.7522
+    },
+    "F1": {
+      "Linear SVM": 0.7809,
+      "Logistic Regression": 0.779,
+      "Complement Naive Bayes": 0.7508
+    },
+    "Precision": {
+      "Linear SVM": 0.766,
+      "Logistic Regression": 0.7666,
+      "Complement Naive Bayes": 0.7546
+    },
+    "Recall": {
+      "Linear SVM": 0.7963,
+      "Logistic Regression": 0.7917,
+      "Complement Naive Bayes": 0.747
+    },
+    "ROC-AUC": {
+      "Linear SVM": 0.8592,
+      "Logistic Regression": 0.8588,
+      "Complement Naive Bayes": 0.8307
+    }
+  },
+  "top_pos_words": [
+    "cant wait",
+    "thank",
+    "thanks",
+    "wish luck",
+    "awesome",
+    "love",
+    "yay",
+    "glad",
+    "welcome",
+    "smile"
+  ],
+  "top_neg_words": [
+    "sad",
+    "miss",
+    "cant",
+    "sick",
+    "wish",
+    "sadly",
+    "hate",
+    "poor",
+    "missing",
+    "sucks"
+  ]
+}
