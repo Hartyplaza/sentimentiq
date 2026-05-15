@@ -55,7 +55,7 @@ div[data-testid="stRadio"] label {{
     border: 1.5px solid {BORDER2} !important;
     border-radius: 30px !important;
     padding: 0.45rem 1.2rem !important;
-    color: {TEXT_MUT} !important;
+    color: {TEXT_PRI} !important;
     font-size: 0.82rem !important;
     font-weight: 500 !important;
     cursor: pointer !important;
